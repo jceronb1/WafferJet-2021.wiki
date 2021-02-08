@@ -12,4 +12,5 @@ Aplicación móvil que desea fomentar y facilitar los viajes compartidos conect
 Tengo 22 años, actualmente estoy cursando octavo semestre de Ingeniería de sistemas de la Pontifica Universidad Javeriana. Mi énfasis esta orientado a la construcción de software y a los sistemas de información y gestión. Me motiva seguir enriqueciendo mi conocimiento día a día para poder aplicarlos y contribuir al desarrollo tecnológico y digital. <hr>
 ### Simón Dávila Saravia
 <a href="https://taladrofc.com/images/Simon_Davila_Jd.jpg"><img src="https://taladrofc.com/images/Simon_Davila_Jd.jpg" alt="imagen-simon" border="0" width="200px"></a>
+<br>
 22 años. Actualmente en octavo semestre de Ingeniería de Sistemas con énfasis en Sistemas Inteligentes y Construcción de Software, y en segundo semestre de Ingeniería de Telecomunicaciones y Redes de la Pontificia Universidad Javeriana. Vice Presidente del Club Deportivo Atlético Banfield desde el año 2019. 
