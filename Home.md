@@ -23,5 +23,5 @@ Tengo 22 años, actualmente estoy cursando octavo semestre de Ingeniería de sis
 Tengo 21 años, actualmente estoy cursando octavo semestre de la carrera de Ingeniería de Sistemas con énfasis en computación gráfica y desarrollo de software. Me gusta aprender constantemente cosas nuevas y aplicarlos a la vida real, me apasiona la carrera y también me gusta bailar y actualmente pertenezco a una agrupación de danza urbana llamada Life Elements. <hr>
 
 ### Diego Burgos Melo
-<a href="https://ibb.co/dGfp2yj"><img src="https://i.ibb.co/J5cp7Pm/Diego.png" alt="Diego" border="0" width:"200px"></a><br>
+<a href="https://ibb.co/dGfp2yj"><img src="https://i.ibb.co/J5cp7Pm/Diego.png" alt="Diego" border="0" ></a><br>
 Hola! Soy un patabroki :V 
