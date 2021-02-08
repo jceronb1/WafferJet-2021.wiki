@@ -9,4 +9,4 @@ Aplicación movil que busca conectar conductores y pasajeros para el desplazami
 ### Gabriel Gomez Corredor
 <a href="https://ibb.co/mXC00GL"><img src="https://i.ibb.co/WPW006b/imagen-gabriel.jpg" alt="imagen-gabriel" border="0" width="200px"></a>
 <br>
-Yo soy una bebecita que bebe Lean y bebe wiki 
+Tengo 22 años, actualmente estoy cursando octavo semestre de Ingeniería de sistemas de la Pontifica Universidad Javeriana. Mi énfasis esta orientado a la construcción de software y a los sistemas de información y gestión. Me motiva seguir enriqueciendo mi conocimiento día a día para poder aplicarlos y contribuir al desarrollo tecnológico y digital. 
