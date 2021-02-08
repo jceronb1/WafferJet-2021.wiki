@@ -6,11 +6,18 @@ Aplicación móvil que desea fomentar y facilitar los viajes compartidos conect
 ### Juan Pablo Mendez Perdomo
 <a href="https://ibb.co/w7sNb9G"><img src="https://i.ibb.co/Mf6DjYw/Whats-App-Image-2020-08-19-at-2-58-53-PM.jpg" alt="Whats-App-Image-2020-08-19-at-2-58-53-PM" border=""  width="200"></a><br></br>
 21 años. Estudiante de octavo semestre de Ingeniería de sistemas de la Pontifica Universidad Javeriana. Enfocado en el énfasis de seguridad informática y construcción de software, como buen ingeniero trato de aprender día a día para poder aportar al país con mis conocimientos.<hr>
+
 ### Gabriel Gomez Corredor
 <a href="https://ibb.co/mXC00GL"><img src="https://i.ibb.co/WPW006b/imagen-gabriel.jpg" alt="imagen-gabriel" border="0" width="200px"></a>
 <br>
 Tengo 22 años, actualmente estoy cursando octavo semestre de Ingeniería de sistemas de la Pontifica Universidad Javeriana. Mi énfasis esta orientado a la construcción de software y a los sistemas de información y gestión. Me motiva seguir enriqueciendo mi conocimiento día a día para poder aplicarlos y contribuir al desarrollo tecnológico y digital. <hr>
+
 ### Simón Dávila Saravia
 <a href="https://taladrofc.com/images/Simon_Davila_Jd.jpg"><img src="https://taladrofc.com/images/Simon_Davila_Jd.jpg" alt="imagen-simon" border="0" width="200px"></a>
 <br>
 22 años. Actualmente en octavo semestre de Ingeniería de Sistemas con énfasis en Sistemas Inteligentes y Construcción de Software, y en segundo semestre de Ingeniería de Telecomunicaciones y Redes de la Pontificia Universidad Javeriana. Vice Presidente del Club Deportivo Atlético Banfield desde el año 2019. 
+
+### Juan Diego Campos Neira
+<a href="https://ibb.co/Z1C7S5Z"><img src="https://i.ibb.co/k6FvJjd/IMG-0297.jpg" alt="IMG-0297" border="0"></a><br /><a target='_blank' href='https://es.imgbb.com/'>fotos com</a><br />
+<br> 
+Tengo 21 años, actualmente estoy cursando octavo semestre de la carrera de Ingeniería de Sistemas con énfasis en computación gráfica y desarrollo de software. Me gusta aprender constantemente cosas nuevas y aplicarlos a la vida real, también me gusta bailar y actualmente pertenezco a una agrupación de danza urbana llamada Life Elements
