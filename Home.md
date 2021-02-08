@@ -15,9 +15,13 @@ Tengo 22 años, actualmente estoy cursando octavo semestre de Ingeniería de sis
 ### Simón Dávila Saravia
 <a href="https://taladrofc.com/images/Simon_Davila_Jd.jpg"><img src="https://taladrofc.com/images/Simon_Davila_Jd.jpg" alt="imagen-simon" border="0" width="200px"></a>
 <br>
-22 años. Actualmente en octavo semestre de Ingeniería de Sistemas con énfasis en Sistemas Inteligentes y Construcción de Software, y en segundo semestre de Ingeniería de Telecomunicaciones y Redes de la Pontificia Universidad Javeriana. Vice Presidente del Club Deportivo Atlético Banfield desde el año 2019. 
+22 años. Actualmente en octavo semestre de Ingeniería de Sistemas con énfasis en Sistemas Inteligentes y Construcción de Software, y en segundo semestre de Ingeniería de Telecomunicaciones y Redes de la Pontificia Universidad Javeriana. Vice Presidente del Club Deportivo Atlético Banfield desde el año 2019. <hr>
 
 ### Juan Diego Campos Neira
 <a href="https://ibb.co/Z1C7S5Z"><img src="https://i.ibb.co/k6FvJjd/IMG-0297.jpg" alt="IMG-0297" border="0" width="200px"></a><br /><a target='_blank' href='https://es.imgbb.com/'></a><br/>
 <br> 
-Tengo 21 años, actualmente estoy cursando octavo semestre de la carrera de Ingeniería de Sistemas con énfasis en computación gráfica y desarrollo de software. Me gusta aprender constantemente cosas nuevas y aplicarlos a la vida real, me apasiona la carrera y también me gusta bailar y actualmente pertenezco a una agrupación de danza urbana llamada Life Elements
+Tengo 21 años, actualmente estoy cursando octavo semestre de la carrera de Ingeniería de Sistemas con énfasis en computación gráfica y desarrollo de software. Me gusta aprender constantemente cosas nuevas y aplicarlos a la vida real, me apasiona la carrera y también me gusta bailar y actualmente pertenezco a una agrupación de danza urbana llamada Life Elements. <hr>
+
+### Diego Burgos Melo
+<a href="https://ibb.co/dGfp2yj"><img src="https://i.ibb.co/J5cp7Pm/Diego.png" alt="Diego" border="0"></a><br>
+Hola! Soy un patabroki :V 
