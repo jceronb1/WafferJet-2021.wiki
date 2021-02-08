@@ -20,4 +20,4 @@ Tengo 22 años, actualmente estoy cursando octavo semestre de Ingeniería de sis
 ### Juan Diego Campos Neira
 <a href="https://ibb.co/Z1C7S5Z"><img src="https://i.ibb.co/k6FvJjd/IMG-0297.jpg" alt="IMG-0297" border="0" width="200px"></a><br /><a target='_blank' href='https://es.imgbb.com/'></a><br/>
 <br> 
-Tengo 21 años, actualmente estoy cursando octavo semestre de la carrera de Ingeniería de Sistemas con énfasis en computación gráfica y desarrollo de software. Me gusta aprender constantemente cosas nuevas y aplicarlos a la vida real, también me gusta bailar y actualmente pertenezco a una agrupación de danza urbana llamada Life Elements
+Tengo 21 años, actualmente estoy cursando octavo semestre de la carrera de Ingeniería de Sistemas con énfasis en computación gráfica y desarrollo de software. Me gusta aprender constantemente cosas nuevas y aplicarlos a la vida real, me apasiona la carrera y también me gusta bailar y actualmente pertenezco a una agrupación de danza urbana llamada Life Elements
