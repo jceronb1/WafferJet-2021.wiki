@@ -1,6 +1,9 @@
 Welcome to the WafferJet-2021 wiki!
-# WeMove
+# U-Vallet
 Aplicación móvil que desea fomentar y facilitar los viajes compartidos conectando a miembros de la comunidad educativa de la Pontificia Universidad Javeriana que se transportan en su vehículo propio desde y hacía el campus de la universidad.
+# Diagrama de clases
+<a href="https://ibb.co/nDxLvZ4"><img src="https://i.ibb.co/mHfcw1d/clases-u-vallet.png" alt="clases-u-vallet" border="0" width="200px"></a>
+
 ## Equipo: WafferJet
 # Integrantes:
 ### Juan Pablo Mendez Perdomo
